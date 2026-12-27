@@ -5,8 +5,8 @@
 // NEXUS WIFI MANAGER
 // =================================
 
-const char* WIFI_SSID = "TEN_WIFI";
-const char* WIFI_PASSWORD = "MAT_KHAU_WIFI";
+const char* WIFI_SSID = "nhat minh";
+const char* WIFI_PASSWORD = "nhatminh";
 
 const char* AP_SSID = "NEXUS_SETUP";
 const char* AP_PASSWORD = "12345678";

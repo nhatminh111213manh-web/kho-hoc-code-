@@ -1,0 +1,3 @@
+cat << 'EOF' > .gitattributes
+.vscode/** linguist-generated=true
+EOF

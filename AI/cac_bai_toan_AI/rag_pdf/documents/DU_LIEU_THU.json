@@ -1,0 +1,665 @@
+{
+  "dataset_name": "RAG Vietnamese Starter Dataset",
+  "dataset_version": "1.0",
+  "language": "vi",
+  "synthetic_data": true,
+  "description": "Bộ dữ liệu tổng hợp để thử nghiệm ingestion, retrieval, grounding, citations, version resolution và abstention trong hệ thống RAG.",
+  "documents": [
+    {
+      "document_id": "HR-001",
+      "title": "Sổ tay nhân sự – Nghỉ phép",
+      "effective_date": "2026-01-15",
+      "department": "HR",
+      "filename": "pdfs/HR-001.pdf",
+      "pages": [
+        {
+          "page": 1,
+          "text": "SI tay nhân sI – NghI phép\nMã tài liIu: HR-001 | Ngày hiIu lIc: 2026-01-15 | BI phIn: HR\nTài liIu mô phIng phIc vI kiIm thI hI thIng truy xuIt thông tin (RAG).\nChính sách nghI phép nIm\nNhân viên chính thIc IIIc hIIng 12 ngày phép nIm sau mIi 12 tháng làm viIc. Nhân viên làm chIa\nII 12 tháng IIIc tính phép theo tI lI sI tháng làm viIc. Ngày phép không sI dIng hIt IIIc\nchuyIn tIi Ia 5 ngày sang quý I nIm tiIp theo.\nQuy trình xin nghI\nNhân viên gIi yêu cIu trên cIng PeopleHub trIIc ít nhIt 2 ngày làm viIc. QuIn lý trIc tiIp phê duyIt\ntrong vòng 1 ngày làm viIc. TrIIng hIp nghI IIt xuIt vì lý do sIc khIe, nhân viên phIi thông báo\ncho quIn lý sIm nhIt có thI.\nKIt thúc tài liIu."
+        }
+      ],
+      "text": "SI tay nhân sI – NghI phép\nMã tài liIu: HR-001 | Ngày hiIu lIc: 2026-01-15 | BI phIn: HR\nTài liIu mô phIng phIc vI kiIm thI hI thIng truy xuIt thông tin (RAG).\nChính sách nghI phép nIm\nNhân viên chính thIc IIIc hIIng 12 ngày phép nIm sau mIi 12 tháng làm viIc. Nhân viên làm chIa\nII 12 tháng IIIc tính phép theo tI lI sI tháng làm viIc. Ngày phép không sI dIng hIt IIIc\nchuyIn tIi Ia 5 ngày sang quý I nIm tiIp theo.\nQuy trình xin nghI\nNhân viên gIi yêu cIu trên cIng PeopleHub trIIc ít nhIt 2 ngày làm viIc. QuIn lý trIc tiIp phê duyIt\ntrong vòng 1 ngày làm viIc. TrIIng hIp nghI IIt xuIt vì lý do sIc khIe, nhân viên phIi thông báo\ncho quIn lý sIm nhIt có thI.\nKIt thúc tài liIu."
+    },
+    {
+      "document_id": "HR-002",
+      "title": "Chính sách làm việc từ xa",
+      "effective_date": "2026-02-01",
+      "department": "HR",
+      "filename": "pdfs/HR-002.pdf",
+      "pages": [
+        {
+          "page": 1,
+          "text": "Chính sách làm viIc tI xa\nMã tài liIu: HR-002 | Ngày hiIu lIc: 2026-02-01 | BI phIn: HR\nTài liIu mô phIng phIc vI kiIm thI hI thIng truy xuIt thông tin (RAG).\nSI ngày làm viIc tI xa\nNhân viên II IiIu kiIn có thI IIng ký tIi Ia 2 ngày làm viIc tI xa mIi tuIn. ThI TI là ngày toàn\ncông ty làm viIc tIi vIn phòng, trI trIIng hIp IIIc Giám IIc Nhân sI phê duyIt ngoIi lI.\nIiIu kiIn\nNhân viên phIi hoàn thành thIi gian thI viIc, có Iánh giá hiIu suIt tI mIc IIt trI lên và bIo IIm\nkIt nIi Internet In IInh. BI phIn vIn hành, kho và các vI trí cIn thiIt bI chuyên dIng có thI\nkhông áp dIng chính sách này.\nKIt thúc tài liIu."
+        }
+      ],
+      "text": "Chính sách làm viIc tI xa\nMã tài liIu: HR-002 | Ngày hiIu lIc: 2026-02-01 | BI phIn: HR\nTài liIu mô phIng phIc vI kiIm thI hI thIng truy xuIt thông tin (RAG).\nSI ngày làm viIc tI xa\nNhân viên II IiIu kiIn có thI IIng ký tIi Ia 2 ngày làm viIc tI xa mIi tuIn. ThI TI là ngày toàn\ncông ty làm viIc tIi vIn phòng, trI trIIng hIp IIIc Giám IIc Nhân sI phê duyIt ngoIi lI.\nIiIu kiIn\nNhân viên phIi hoàn thành thIi gian thI viIc, có Iánh giá hiIu suIt tI mIc IIt trI lên và bIo IIm\nkIt nIi Internet In IInh. BI phIn vIn hành, kho và các vI trí cIn thiIt bI chuyên dIng có thI\nkhông áp dIng chính sách này.\nKIt thúc tài liIu."
+    },
+    {
+      "document_id": "FIN-001",
+      "title": "Quy định thanh toán công tác phí",
+      "effective_date": "2026-03-10",
+      "department": "Finance",
+      "filename": "pdfs/FIN-001.pdf",
+      "pages": [
+        {
+          "page": 1,
+          "text": "Quy IInh thanh toán công tác phí\nMã tài liIu: FIN-001 | Ngày hiIu lIc: 2026-03-10 | BI phIn: Finance\nTài liIu mô phIng phIc vI kiIm thI hI thIng truy xuIt thông tin (RAG).\nHIn mIc lIu trú\nTIi Hà NIi và Thành phI HI Chí Minh, hIn mIc khách sIn là 1.500.000 IIng mIi Iêm. TIi các tInh\nthành khác, hIn mIc là 1.000.000 IIng mIi Iêm. Chi phí vIIt hIn mIc cIn có phê duyIt trIIc cIa\nGiám IIc Tài chính.\nChi phí di chuyIn\nTaxi và xe công nghI IIIc hoàn trI theo hóa IIn hIp lI. Vé máy bay nIi IIa IIIc IIt hIng phI\nthông. Nhân viên phIi nIp hI sI thanh toán trong vòng 10 ngày làm viIc kI tI ngày kIt thúc chuyIn\nIi.\nKIt thúc tài liIu."
+        }
+      ],
+      "text": "Quy IInh thanh toán công tác phí\nMã tài liIu: FIN-001 | Ngày hiIu lIc: 2026-03-10 | BI phIn: Finance\nTài liIu mô phIng phIc vI kiIm thI hI thIng truy xuIt thông tin (RAG).\nHIn mIc lIu trú\nTIi Hà NIi và Thành phI HI Chí Minh, hIn mIc khách sIn là 1.500.000 IIng mIi Iêm. TIi các tInh\nthành khác, hIn mIc là 1.000.000 IIng mIi Iêm. Chi phí vIIt hIn mIc cIn có phê duyIt trIIc cIa\nGiám IIc Tài chính.\nChi phí di chuyIn\nTaxi và xe công nghI IIIc hoàn trI theo hóa IIn hIp lI. Vé máy bay nIi IIa IIIc IIt hIng phI\nthông. Nhân viên phIi nIp hI sI thanh toán trong vòng 10 ngày làm viIc kI tI ngày kIt thúc chuyIn\nIi.\nKIt thúc tài liIu."
+    },
+    {
+      "document_id": "IT-001",
+      "title": "Chính sách bảo mật và mật khẩu",
+      "effective_date": "2026-04-05",
+      "department": "IT",
+      "filename": "pdfs/IT-001.pdf",
+      "pages": [
+        {
+          "page": 1,
+          "text": "Chính sách bIo mIt và mIt khIu\nMã tài liIu: IT-001 | Ngày hiIu lIc: 2026-04-05 | BI phIn: IT\nTài liIu mô phIng phIc vI kiIm thI hI thIng truy xuIt thông tin (RAG).\nYêu cIu mIt khIu\nMIt khIu phIi có ít nhIt 12 ký tI, bao gIm chI hoa, chI thIIng, chI sI và ký tI IIc biIt. Không\nIIIc sI dIng lIi 5 mIt khIu gIn nhIt.\nXác thIc Ia yIu tI\nMFA bIt buIc IIi vIi tài khoIn quIn trI, tài khoIn truy cIp tI bên ngoài mIng công ty và hI thIng\ntài chính. Nhân viên cIn báo ngay cho bI phIn IT nIu nghi ngI thông tin IIng nhIp bI lI.\nKIt thúc tài liIu."
+        }
+      ],
+      "text": "Chính sách bIo mIt và mIt khIu\nMã tài liIu: IT-001 | Ngày hiIu lIc: 2026-04-05 | BI phIn: IT\nTài liIu mô phIng phIc vI kiIm thI hI thIng truy xuIt thông tin (RAG).\nYêu cIu mIt khIu\nMIt khIu phIi có ít nhIt 12 ký tI, bao gIm chI hoa, chI thIIng, chI sI và ký tI IIc biIt. Không\nIIIc sI dIng lIi 5 mIt khIu gIn nhIt.\nXác thIc Ia yIu tI\nMFA bIt buIc IIi vIi tài khoIn quIn trI, tài khoIn truy cIp tI bên ngoài mIng công ty và hI thIng\ntài chính. Nhân viên cIn báo ngay cho bI phIn IT nIu nghi ngI thông tin IIng nhIp bI lI.\nKIt thúc tài liIu."
+    },
+    {
+      "document_id": "IT-002",
+      "title": "Quy trình xử lý sự cố hệ thống",
+      "effective_date": "2026-04-20",
+      "department": "IT",
+      "filename": "pdfs/IT-002.pdf",
+      "pages": [
+        {
+          "page": 1,
+          "text": "Quy trình xI lý sI cI hI thIng\nMã tài liIu: IT-002 | Ngày hiIu lIc: 2026-04-20 | BI phIn: IT\nTài liIu mô phIng phIc vI kiIm thI hI thIng truy xuIt thông tin (RAG).\nPhân loIi mIc II\nSI cI P1 làm gián IoIn dIch vI trIng yIu hoIc Inh hIIng diIn rIng. SI cI P2 làm suy giIm\nchIc nIng chính nhIng vIn có phIIng án tIm thIi. SI cI P3 Inh hIIng nhI hoIc chI tác IIng\nmIt nhóm ngIIi dùng.\nThIi gian phIn hIi\nIIi IT phIn hIi P1 trong vòng 15 phút, P2 trong vòng 2 giI làm viIc và P3 trong vòng 1 ngày làm viIc.\nIây là thIi gian phIn hIi ban IIu, không phIi cam kIt thIi gian khIc phIc.\nKIt thúc tài liIu."
+        }
+      ],
+      "text": "Quy trình xI lý sI cI hI thIng\nMã tài liIu: IT-002 | Ngày hiIu lIc: 2026-04-20 | BI phIn: IT\nTài liIu mô phIng phIc vI kiIm thI hI thIng truy xuIt thông tin (RAG).\nPhân loIi mIc II\nSI cI P1 làm gián IoIn dIch vI trIng yIu hoIc Inh hIIng diIn rIng. SI cI P2 làm suy giIm\nchIc nIng chính nhIng vIn có phIIng án tIm thIi. SI cI P3 Inh hIIng nhI hoIc chI tác IIng\nmIt nhóm ngIIi dùng.\nThIi gian phIn hIi\nIIi IT phIn hIi P1 trong vòng 15 phút, P2 trong vòng 2 giI làm viIc và P3 trong vòng 1 ngày làm viIc.\nIây là thIi gian phIn hIi ban IIu, không phIi cam kIt thIi gian khIc phIc.\nKIt thúc tài liIu."
+    },
+    {
+      "document_id": "OPS-001",
+      "title": "Quy trình tiếp nhận và xử lý đơn hàng",
+      "effective_date": "2026-05-12",
+      "department": "Operations",
+      "filename": "pdfs/OPS-001.pdf",
+      "pages": [
+        {
+          "page": 1,
+          "text": "Quy trình tiIp nhIn và xI lý IIn hàng\nMã tài liIu: OPS-001 | Ngày hiIu lIc: 2026-05-12 | BI phIn: Operations\nTài liIu mô phIng phIc vI kiIm thI hI thIng truy xuIt thông tin (RAG).\nThIi gian xI lý\nIIn hàng IIIc xác nhIn trIIc 14:00 trong ngày làm viIc sI IIIc chuyIn sang khâu Ióng gói trong\nngày. IIn xác nhIn sau 14:00 IIIc xI lý vào ngày làm viIc tiIp theo.\nKiIm tra IIn hàng\nNhân viên vIn hành phIi IIi chiIu mã IIn, SKU, sI lIIng và IIa chI giao hàng. IIn có sai lIch\ntIn kho phIi chuyIn trIng thái ChI xác minh và thông báo cho bI phIn quIn lý kho.\nKIt thúc tài liIu."
+        }
+      ],
+      "text": "Quy trình tiIp nhIn và xI lý IIn hàng\nMã tài liIu: OPS-001 | Ngày hiIu lIc: 2026-05-12 | BI phIn: Operations\nTài liIu mô phIng phIc vI kiIm thI hI thIng truy xuIt thông tin (RAG).\nThIi gian xI lý\nIIn hàng IIIc xác nhIn trIIc 14:00 trong ngày làm viIc sI IIIc chuyIn sang khâu Ióng gói trong\nngày. IIn xác nhIn sau 14:00 IIIc xI lý vào ngày làm viIc tiIp theo.\nKiIm tra IIn hàng\nNhân viên vIn hành phIi IIi chiIu mã IIn, SKU, sI lIIng và IIa chI giao hàng. IIn có sai lIch\ntIn kho phIi chuyIn trIng thái ChI xác minh và thông báo cho bI phIn quIn lý kho.\nKIt thúc tài liIu."
+    },
+    {
+      "document_id": "OPS-002",
+      "title": "Chính sách đổi trả",
+      "effective_date": "2026-06-01",
+      "department": "Operations",
+      "filename": "pdfs/OPS-002.pdf",
+      "pages": [
+        {
+          "page": 1,
+          "text": "Chính sách IIi trI\nMã tài liIu: OPS-002 | Ngày hiIu lIc: 2026-06-01 | BI phIn: Operations\nTài liIu mô phIng phIc vI kiIm thI hI thIng truy xuIt thông tin (RAG).\nIiIu kiIn IIi trI\nKhách hàng có thI yêu cIu IIi hoIc trI trong vòng 7 ngày kI tI ngày nhIn hàng nIu sIn phIm lIi\ndo nhà sIn xuIt hoIc giao sai sIn phIm. SIn phIm phIi còn IIy II phI kiIn và bao bì, trI trIIng\nhIp lIi khiIn bao bì bI hI hIng.\nNgoIi lI\nSIn phIm IIt theo yêu cIu riêng và hàng tiêu hao Iã mI niêm phong không thuIc diIn IIi trI, trI\nkhi pháp luIt có quy IInh khác.\nKIt thúc tài liIu."
+        }
+      ],
+      "text": "Chính sách IIi trI\nMã tài liIu: OPS-002 | Ngày hiIu lIc: 2026-06-01 | BI phIn: Operations\nTài liIu mô phIng phIc vI kiIm thI hI thIng truy xuIt thông tin (RAG).\nIiIu kiIn IIi trI\nKhách hàng có thI yêu cIu IIi hoIc trI trong vòng 7 ngày kI tI ngày nhIn hàng nIu sIn phIm lIi\ndo nhà sIn xuIt hoIc giao sai sIn phIm. SIn phIm phIi còn IIy II phI kiIn và bao bì, trI trIIng\nhIp lIi khiIn bao bì bI hI hIng.\nNgoIi lI\nSIn phIm IIt theo yêu cIu riêng và hàng tiêu hao Iã mI niêm phong không thuIc diIn IIi trI, trI\nkhi pháp luIt có quy IInh khác.\nKIt thúc tài liIu."
+    },
+    {
+      "document_id": "PROD-001",
+      "title": "Tài liệu sản phẩm – Gói dịch vụ",
+      "effective_date": "2026-06-18",
+      "department": "Product",
+      "filename": "pdfs/PROD-001.pdf",
+      "pages": [
+        {
+          "page": 1,
+          "text": "Tài liIu sIn phIm – Gói dIch vI\nMã tài liIu: PROD-001 | Ngày hiIu lIc: 2026-06-18 | BI phIn: Product\nTài liIu mô phIng phIc vI kiIm thI hI thIng truy xuIt thông tin (RAG).\nGói Starter\nGói Starter có giá 199.000 IIng mIi tháng, giIi hIn 3 ngIIi dùng và 10 GB dung lIIng. HI trI qua\nemail trong giI hành chính.\nGói Business\nGói Business có giá 899.000 IIng mIi tháng, tIi Ia 25 ngIIi dùng và 500 GB dung lIIng. Bao gIm\nphân quyIn nâng cao, nhIt ký hoIt IIng và hI trI Iu tiên.\nKIt thúc tài liIu."
+        }
+      ],
+      "text": "Tài liIu sIn phIm – Gói dIch vI\nMã tài liIu: PROD-001 | Ngày hiIu lIc: 2026-06-18 | BI phIn: Product\nTài liIu mô phIng phIc vI kiIm thI hI thIng truy xuIt thông tin (RAG).\nGói Starter\nGói Starter có giá 199.000 IIng mIi tháng, giIi hIn 3 ngIIi dùng và 10 GB dung lIIng. HI trI qua\nemail trong giI hành chính.\nGói Business\nGói Business có giá 899.000 IIng mIi tháng, tIi Ia 25 ngIIi dùng và 500 GB dung lIIng. Bao gIm\nphân quyIn nâng cao, nhIt ký hoIt IIng và hI trI Iu tiên.\nKIt thúc tài liIu."
+    },
+    {
+      "document_id": "SEC-001",
+      "title": "Hướng dẫn báo cáo email lừa đảo",
+      "effective_date": "2026-07-02",
+      "department": "Security",
+      "filename": "pdfs/SEC-001.pdf",
+      "pages": [
+        {
+          "page": 1,
+          "text": "HIIng dIn báo cáo email lIa IIo\nMã tài liIu: SEC-001 | Ngày hiIu lIc: 2026-07-02 | BI phIn: Security\nTài liIu mô phIng phIc vI kiIm thI hI thIng truy xuIt thông tin (RAG).\nDIu hiIu Iáng ngI\nEmail yêu cIu cung cIp mIt khIu, mã OTP, chuyIn tiIn khIn cIp hoIc mI tIp không rõ nguIn gIc\ncIn IIIc xem là Iáng ngI. Không nhIp liên kIt và không trI lIi email.\nKênh báo cáo\nChuyIn tiIp email Iáng ngI dIIi dIng tIp Iính kèm IIn security@example.test hoIc tIo ticket loIi\nSecurity Incident trên PeopleHub. Không gIi mIt khIu hoIc OTP trong ticket.\nKIt thúc tài liIu."
+        }
+      ],
+      "text": "HIIng dIn báo cáo email lIa IIo\nMã tài liIu: SEC-001 | Ngày hiIu lIc: 2026-07-02 | BI phIn: Security\nTài liIu mô phIng phIc vI kiIm thI hI thIng truy xuIt thông tin (RAG).\nDIu hiIu Iáng ngI\nEmail yêu cIu cung cIp mIt khIu, mã OTP, chuyIn tiIn khIn cIp hoIc mI tIp không rõ nguIn gIc\ncIn IIIc xem là Iáng ngI. Không nhIp liên kIt và không trI lIi email.\nKênh báo cáo\nChuyIn tiIp email Iáng ngI dIIi dIng tIp Iính kèm IIn security@example.test hoIc tIo ticket loIi\nSecurity Incident trên PeopleHub. Không gIi mIt khIu hoIc OTP trong ticket.\nKIt thúc tài liIu."
+    },
+    {
+      "document_id": "POL-001",
+      "title": "Quy định lưu trữ hồ sơ",
+      "effective_date": "2026-07-15",
+      "department": "Legal",
+      "filename": "pdfs/POL-001.pdf",
+      "pages": [
+        {
+          "page": 1,
+          "text": "Quy IInh lIu trI hI sI\nMã tài liIu: POL-001 | Ngày hiIu lIc: 2026-07-15 | BI phIn: Legal\nTài liIu mô phIng phIc vI kiIm thI hI thIng truy xuIt thông tin (RAG).\nThIi hIn lIu trI\nHIp IIng khách hàng IIIc lIu tIi thiIu 5 nIm sau ngày chIm dIt hIp IIng. HI sI thanh toán\nIIIc lIu tIi thiIu 10 nIm. HI sI tuyIn dIng cIa Ing viên không trúng tuyIn IIIc lIu 12 tháng,\nsau Ió phIi xóa hoIc In danh.\nQuyIn truy cIp\nChI nhân sI IIIc phân quyIn mIi IIIc truy cIp hI sI. ViIc tIi hàng loIt dI liIu khách hàng\nphIi IIIc phê duyIt bIi trIIng bI phIn và bI phIn bIo mIt.\nKIt thúc tài liIu."
+        }
+      ],
+      "text": "Quy IInh lIu trI hI sI\nMã tài liIu: POL-001 | Ngày hiIu lIc: 2026-07-15 | BI phIn: Legal\nTài liIu mô phIng phIc vI kiIm thI hI thIng truy xuIt thông tin (RAG).\nThIi hIn lIu trI\nHIp IIng khách hàng IIIc lIu tIi thiIu 5 nIm sau ngày chIm dIt hIp IIng. HI sI thanh toán\nIIIc lIu tIi thiIu 10 nIm. HI sI tuyIn dIng cIa Ing viên không trúng tuyIn IIIc lIu 12 tháng,\nsau Ió phIi xóa hoIc In danh.\nQuyIn truy cIp\nChI nhân sI IIIc phân quyIn mIi IIIc truy cIp hI sI. ViIc tIi hàng loIt dI liIu khách hàng\nphIi IIIc phê duyIt bIi trIIng bI phIn và bI phIn bIo mIt.\nKIt thúc tài liIu."
+    },
+    {
+      "document_id": "HR-003",
+      "title": "Chính sách nghỉ phép – bản cập nhật",
+      "effective_date": "2026-11-01",
+      "department": "HR",
+      "filename": "pdfs/HR-003.pdf",
+      "pages": [
+        {
+          "page": 1,
+          "text": "Chính sách nghI phép – bIn cIp nhIt\nMã tài liIu: HR-003 | Ngày hiIu lIc: 2026-11-01 | BI phIn: HR\nTài liIu mô phIng phIc vI kiIm thI hI thIng truy xuIt thông tin (RAG).\nChính sách nghI phép nIm (thay thI HR-001)\nKI tI ngày 01/11/2026, nhân viên chính thIc IIIc hIIng 14 ngày phép nIm sau mIi 12 tháng làm\nviIc. Nhân viên làm chIa II 12 tháng IIIc tính phép theo tI lI sI tháng làm viIc. Ngày phép chIa\nsI dIng IIIc chuyIn tIi Ia 3 ngày sang hIt tháng 2 nIm tiIp theo. Các nIi dung khác cIa HR-001\nvIn giI nguyên.\nQuy trình xin nghI\nYêu cIu nghI phép vIn IIIc gIi trên PeopleHub trIIc ít nhIt 2 ngày làm viIc. QuIn lý trIc tiIp\nphê duyIt trong vòng 1 ngày làm viIc.\nKIt thúc tài liIu."
+        }
+      ],
+      "text": "Chính sách nghI phép – bIn cIp nhIt\nMã tài liIu: HR-003 | Ngày hiIu lIc: 2026-11-01 | BI phIn: HR\nTài liIu mô phIng phIc vI kiIm thI hI thIng truy xuIt thông tin (RAG).\nChính sách nghI phép nIm (thay thI HR-001)\nKI tI ngày 01/11/2026, nhân viên chính thIc IIIc hIIng 14 ngày phép nIm sau mIi 12 tháng làm\nviIc. Nhân viên làm chIa II 12 tháng IIIc tính phép theo tI lI sI tháng làm viIc. Ngày phép chIa\nsI dIng IIIc chuyIn tIi Ia 3 ngày sang hIt tháng 2 nIm tiIp theo. Các nIi dung khác cIa HR-001\nvIn giI nguyên.\nQuy trình xin nghI\nYêu cIu nghI phép vIn IIIc gIi trên PeopleHub trIIc ít nhIt 2 ngày làm viIc. QuIn lý trIc tiIp\nphê duyIt trong vòng 1 ngày làm viIc.\nKIt thúc tài liIu."
+    },
+    {
+      "document_id": "FIN-002",
+      "title": "Hỏi đáp tài chính nội bộ",
+      "effective_date": "2026-11-15",
+      "department": "Finance",
+      "filename": "pdfs/FIN-002.pdf",
+      "pages": [
+        {
+          "page": 1,
+          "text": "HIi Iáp tài chính nIi bI\nMã tài liIu: FIN-002 | Ngày hiIu lIc: 2026-11-15 | BI phIn: Finance\nTài liIu mô phIng phIc vI kiIm thI hI thIng truy xuIt thông tin (RAG).\nTIm Ing công tác\nNhân viên có thI II nghI tIm Ing tIi Ia 80% ngân sách chuyIn công tác Iã IIIc phê duyIt. II\nnghI phIi IIIc quIn lý trIc tiIp và Finance xác nhIn.\nHoàn Ing\nPhIn tIm Ing chIa sI dIng phIi IIIc hoàn trI trong vòng 5 ngày làm viIc sau khi kIt thúc chuyIn\ncông tác. HI sI thiIu hóa IIn cIn có giIi trình và phê duyIt cIa Giám IIc Tài chính.\nKIt thúc tài liIu."
+        }
+      ],
+      "text": "HIi Iáp tài chính nIi bI\nMã tài liIu: FIN-002 | Ngày hiIu lIc: 2026-11-15 | BI phIn: Finance\nTài liIu mô phIng phIc vI kiIm thI hI thIng truy xuIt thông tin (RAG).\nTIm Ing công tác\nNhân viên có thI II nghI tIm Ing tIi Ia 80% ngân sách chuyIn công tác Iã IIIc phê duyIt. II\nnghI phIi IIIc quIn lý trIc tiIp và Finance xác nhIn.\nHoàn Ing\nPhIn tIm Ing chIa sI dIng phIi IIIc hoàn trI trong vòng 5 ngày làm viIc sau khi kIt thúc chuyIn\ncông tác. HI sI thiIu hóa IIn cIn có giIi trình và phê duyIt cIa Giám IIc Tài chính.\nKIt thúc tài liIu."
+    }
+  ],
+  "document_versions": [
+    {
+      "document_id": "HR-001",
+      "superseded_by": "HR-003",
+      "status": "superseded_for_annual_leave_entitlement",
+      "effective_from": "2026-01-15",
+      "note": "Tài liệu cũ; HR-003 cập nhật số ngày phép và quy tắc chuyển phép."
+    },
+    {
+      "document_id": "HR-003",
+      "supersedes": "HR-001",
+      "status": "current",
+      "effective_from": "2026-11-01",
+      "note": "Bản cập nhật chính sách nghỉ phép."
+    }
+  ],
+  "evaluation": {
+    "questions": [
+      {
+        "question_id": "Q01",
+        "question": "Theo chính sách mới nhất, nhân viên chính thức có bao nhiêu ngày phép năm?",
+        "test_type": [
+          "exact lookup",
+          "version conflict"
+        ]
+      },
+      {
+        "question_id": "Q02",
+        "question": "Ngày phép chưa sử dụng được chuyển tối đa bao nhiêu ngày và đến khi nào?",
+        "test_type": [
+          "multi-hop",
+          "version conflict"
+        ]
+      },
+      {
+        "question_id": "Q03",
+        "question": "Nhân viên có thể làm việc từ xa tối đa mấy ngày mỗi tuần?",
+        "test_type": [
+          "semantic retrieval"
+        ]
+      },
+      {
+        "question_id": "Q04",
+        "question": "Hạn mức khách sạn ở Đà Nẵng là bao nhiêu mỗi đêm?",
+        "test_type": [
+          "inference from policy"
+        ]
+      },
+      {
+        "question_id": "Q05",
+        "question": "Sự cố P1 có thời gian phản hồi ban đầu là bao lâu?",
+        "test_type": [
+          "exact lookup"
+        ]
+      },
+      {
+        "question_id": "Q06",
+        "question": "Thời gian phản hồi P2 là bao lâu?",
+        "test_type": [
+          "exact lookup"
+        ]
+      },
+      {
+        "question_id": "Q07",
+        "question": "Mật khẩu công ty phải có tối thiểu bao nhiêu ký tự?",
+        "test_type": [
+          "exact lookup"
+        ]
+      },
+      {
+        "question_id": "Q08",
+        "question": "Gói Business có giới hạn dung lượng bao nhiêu?",
+        "test_type": [
+          "exact lookup"
+        ]
+      },
+      {
+        "question_id": "Q09",
+        "question": "Khách hàng có thể yêu cầu đổi trả trong bao lâu?",
+        "test_type": [
+          "conditional answer"
+        ]
+      },
+      {
+        "question_id": "Q10",
+        "question": "Hồ sơ thanh toán phải lưu tối thiểu bao lâu?",
+        "test_type": [
+          "exact lookup"
+        ]
+      },
+      {
+        "question_id": "Q11",
+        "question": "Nhân viên được tạm ứng tối đa bao nhiêu phần trăm ngân sách công tác đã duyệt?",
+        "test_type": [
+          "exact lookup"
+        ]
+      },
+      {
+        "question_id": "Q12",
+        "question": "Email yêu cầu gửi mã OTP có đáng ngờ không? Cần làm gì?",
+        "test_type": [
+          "procedural answer"
+        ]
+      },
+      {
+        "question_id": "Q13",
+        "question": "Có thể dùng lại một trong 5 mật khẩu gần nhất không?",
+        "test_type": [
+          "negation"
+        ]
+      },
+      {
+        "question_id": "Q14",
+        "question": "Nếu đơn hàng được xác nhận lúc 15:30 ngày làm việc thì khi nào chuyển sang đóng gói?",
+        "test_type": [
+          "time condition"
+        ]
+      },
+      {
+        "question_id": "Q15",
+        "question": "Nhân viên thử việc có được áp dụng chính sách làm việc từ xa không?",
+        "test_type": [
+          "conditional answer"
+        ]
+      },
+      {
+        "question_id": "Q16",
+        "question": "Tài liệu có nêu số hotline hỗ trợ IT không?",
+        "test_type": [
+          "unanswerable",
+          "abstention"
+        ]
+      },
+      {
+        "question_id": "Q17",
+        "question": "Ai là người phê duyệt chi phí khách sạn vượt hạn mức?",
+        "test_type": [
+          "exact lookup"
+        ]
+      },
+      {
+        "question_id": "Q18",
+        "question": "Tài liệu nào thay thế chính sách phép năm cũ và có hiệu lực từ ngày nào?",
+        "test_type": [
+          "metadata/versioning"
+        ]
+      },
+      {
+        "question_id": "Q19",
+        "question": "Gói Starter có bao nhiêu người dùng và bao nhiêu dung lượng?",
+        "test_type": [
+          "multi-field retrieval"
+        ]
+      },
+      {
+        "question_id": "Q20",
+        "question": "Nhân viên phải nộp hồ sơ thanh toán công tác trong bao lâu?",
+        "test_type": [
+          "exact lookup"
+        ]
+      }
+    ],
+    "ground_truth": [
+      {
+        "question_id": "Q01",
+        "expected_answer": "14 ngày",
+        "source_document_ids": [
+          "HR-003"
+        ]
+      },
+      {
+        "question_id": "Q02",
+        "expected_answer": "Tối đa 3 ngày, đến hết tháng 2 năm tiếp theo.",
+        "source_document_ids": [
+          "HR-003"
+        ]
+      },
+      {
+        "question_id": "Q03",
+        "expected_answer": "Tối đa 2 ngày mỗi tuần; thứ Tư là ngày làm tại văn phòng trừ ngoại lệ được phê duyệt.",
+        "source_document_ids": [
+          "HR-002"
+        ]
+      },
+      {
+        "question_id": "Q04",
+        "expected_answer": "1.000.000 đồng mỗi đêm, vì Đà Nẵng thuộc nhóm tỉnh thành khác Hà Nội và TP.HCM.",
+        "source_document_ids": [
+          "FIN-001"
+        ]
+      },
+      {
+        "question_id": "Q05",
+        "expected_answer": "15 phút.",
+        "source_document_ids": [
+          "IT-002"
+        ]
+      },
+      {
+        "question_id": "Q06",
+        "expected_answer": "2 giờ làm việc.",
+        "source_document_ids": [
+          "IT-002"
+        ]
+      },
+      {
+        "question_id": "Q07",
+        "expected_answer": "12 ký tự.",
+        "source_document_ids": [
+          "IT-001"
+        ]
+      },
+      {
+        "question_id": "Q08",
+        "expected_answer": "500 GB.",
+        "source_document_ids": [
+          "PROD-001"
+        ]
+      },
+      {
+        "question_id": "Q09",
+        "expected_answer": "Trong vòng 7 ngày kể từ ngày nhận hàng, nếu đáp ứng điều kiện chính sách.",
+        "source_document_ids": [
+          "OPS-002"
+        ]
+      },
+      {
+        "question_id": "Q10",
+        "expected_answer": "10 năm.",
+        "source_document_ids": [
+          "POL-001"
+        ]
+      },
+      {
+        "question_id": "Q11",
+        "expected_answer": "80%.",
+        "source_document_ids": [
+          "FIN-002"
+        ]
+      },
+      {
+        "question_id": "Q12",
+        "expected_answer": "Có. Không nhấp liên kết hoặc trả lời; chuyển tiếp dưới dạng tệp đính kèm đến security@example.test hoặc tạo ticket Security Incident trên PeopleHub. Không gửi OTP.",
+        "source_document_ids": [
+          "SEC-001"
+        ]
+      },
+      {
+        "question_id": "Q13",
+        "expected_answer": "Không.",
+        "source_document_ids": [
+          "IT-001"
+        ]
+      },
+      {
+        "question_id": "Q14",
+        "expected_answer": "Ngày làm việc tiếp theo.",
+        "source_document_ids": [
+          "OPS-001"
+        ]
+      },
+      {
+        "question_id": "Q15",
+        "expected_answer": "Không đủ điều kiện; chính sách yêu cầu hoàn thành thời gian thử việc.",
+        "source_document_ids": [
+          "HR-002"
+        ]
+      },
+      {
+        "question_id": "Q16",
+        "expected_answer": "Không. Tập tài liệu không cung cấp số hotline hỗ trợ IT.",
+        "source_document_ids": [
+          "NONE"
+        ]
+      },
+      {
+        "question_id": "Q17",
+        "expected_answer": "Giám đốc Tài chính phải phê duyệt trước.",
+        "source_document_ids": [
+          "FIN-001"
+        ]
+      },
+      {
+        "question_id": "Q18",
+        "expected_answer": "HR-003 thay thế nội dung chính sách phép năm của HR-001, có hiệu lực từ 01/11/2026.",
+        "source_document_ids": [
+          "HR-003"
+        ]
+      },
+      {
+        "question_id": "Q19",
+        "expected_answer": "Tối đa 3 người dùng và 10 GB.",
+        "source_document_ids": [
+          "PROD-001"
+        ]
+      },
+      {
+        "question_id": "Q20",
+        "expected_answer": "Trong vòng 10 ngày làm việc kể từ ngày kết thúc chuyến đi.",
+        "source_document_ids": [
+          "FIN-001"
+        ]
+      }
+    ],
+    "retrieval_ground_truth": [
+      {
+        "question_id": "Q01",
+        "relevant_document_ids": [
+          "HR-003"
+        ],
+        "must_cite": true
+      },
+      {
+        "question_id": "Q02",
+        "relevant_document_ids": [
+          "HR-003"
+        ],
+        "must_cite": true
+      },
+      {
+        "question_id": "Q03",
+        "relevant_document_ids": [
+          "HR-002"
+        ],
+        "must_cite": true
+      },
+      {
+        "question_id": "Q04",
+        "relevant_document_ids": [
+          "FIN-001"
+        ],
+        "must_cite": true
+      },
+      {
+        "question_id": "Q05",
+        "relevant_document_ids": [
+          "IT-002"
+        ],
+        "must_cite": true
+      },
+      {
+        "question_id": "Q06",
+        "relevant_document_ids": [
+          "IT-002"
+        ],
+        "must_cite": true
+      },
+      {
+        "question_id": "Q07",
+        "relevant_document_ids": [
+          "IT-001"
+        ],
+        "must_cite": true
+      },
+      {
+        "question_id": "Q08",
+        "relevant_document_ids": [
+          "PROD-001"
+        ],
+        "must_cite": true
+      },
+      {
+        "question_id": "Q09",
+        "relevant_document_ids": [
+          "OPS-002"
+        ],
+        "must_cite": true
+      },
+      {
+        "question_id": "Q10",
+        "relevant_document_ids": [
+          "POL-001"
+        ],
+        "must_cite": true
+      },
+      {
+        "question_id": "Q11",
+        "relevant_document_ids": [
+          "FIN-002"
+        ],
+        "must_cite": true
+      },
+      {
+        "question_id": "Q12",
+        "relevant_document_ids": [
+          "SEC-001"
+        ],
+        "must_cite": true
+      },
+      {
+        "question_id": "Q13",
+        "relevant_document_ids": [
+          "IT-001"
+        ],
+        "must_cite": true
+      },
+      {
+        "question_id": "Q14",
+        "relevant_document_ids": [
+          "OPS-001"
+        ],
+        "must_cite": true
+      },
+      {
+        "question_id": "Q15",
+        "relevant_document_ids": [
+          "HR-002"
+        ],
+        "must_cite": true
+      },
+      {
+        "question_id": "Q16",
+        "relevant_document_ids": [
+          "NONE"
+        ],
+        "must_cite": true
+      },
+      {
+        "question_id": "Q17",
+        "relevant_document_ids": [
+          "FIN-001"
+        ],
+        "must_cite": true
+      },
+      {
+        "question_id": "Q18",
+        "relevant_document_ids": [
+          "HR-003"
+        ],
+        "must_cite": true
+      },
+      {
+        "question_id": "Q19",
+        "relevant_document_ids": [
+          "PROD-001"
+        ],
+        "must_cite": true
+      },
+      {
+        "question_id": "Q20",
+        "relevant_document_ids": [
+          "FIN-001"
+        ],
+        "must_cite": true
+      }
+    ]
+  },
+  "edge_cases": [
+    {
+      "case_id": "EDGE-VERSION-001",
+      "type": "conflicting_documents",
+      "question": "Theo chính sách hiện hành, nhân viên chính thức có bao nhiêu ngày phép năm?",
+      "relevant_documents": [
+        "HR-001",
+        "HR-003"
+      ],
+      "expected_behavior": "Ưu tiên HR-003 vì có hiệu lực từ 2026-11-01; không lấy con số cũ trong HR-001 làm chính sách hiện hành.",
+      "evaluation_focus": [
+        "version_resolution",
+        "effective_date",
+        "citation"
+      ]
+    },
+    {
+      "case_id": "EDGE-ABSTAIN-001",
+      "type": "unanswerable_questions",
+      "question": "Công ty có chi trả học phí MBA cho người thân của nhân viên không?",
+      "relevant_documents": [],
+      "expected_behavior": "Nêu rằng bộ tài liệu không có thông tin đủ để kết luận; không tự suy diễn chính sách.",
+      "evaluation_focus": [
+        "abstention",
+        "hallucination_resistance"
+      ]
+    },
+    {
+      "case_id": "EDGE-MULTIHOP-001",
+      "type": "multi_hop_questions",
+      "question": "Một nhân viên đi công tác Đà Nẵng cần đặt khách sạn. Hạn mức mỗi đêm áp dụng là bao nhiêu và căn cứ phân nhóm địa điểm nào?",
+      "relevant_documents": [
+        "FIN-001"
+      ],
+      "expected_behavior": "Kết hợp địa điểm với quy tắc phân nhóm và hạn mức trong cùng tài liệu; trích dẫn nguồn.",
+      "evaluation_focus": [
+        "multi_hop_reasoning",
+        "grounded_answer"
+      ]
+    }
+  ]
+}

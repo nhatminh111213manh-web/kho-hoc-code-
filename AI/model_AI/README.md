@@ -127,6 +127,24 @@ Mỗi dòng JSONL có cấu trúc:
 bước đó đúng hoặc phản ánh một quá trình suy nghĩ nội bộ đáng tin cậy. Đây chỉ là demo
 char-level; không dùng kết quả cho quyết định thực tế.
 
+## RAG truy xuất tài liệu PDF
+
+Bộ truy xuất RAG hiện hỗ trợ PDF có lớp văn bản và TXT. Đặt tài liệu vào
+`AI/cac_bai_toan_AI/rag_pdf/documents/`, sau đó cài dependencies và lập chỉ mục:
+
+```bash
+python -m pip install -r AI/cac_bai_toan_AI/rag_pdf/requirements.txt
+python -m AI.cac_bai_toan_AI.rag_pdf.rag_pdf index
+python -m AI.cac_bai_toan_AI.rag_pdf.rag_pdf ask "Câu hỏi về tài liệu"
+```
+
+Chỉ mục đã fit được lưu trong `AI/model_AI/artifacts/rag_pdf_index/`. Có thể
+truyền `--documents` để đọc từ thư mục khác. Đây là TF-IDF retriever được fit
+trên corpus, không phải fine-tune MiniLLM hay mô hình ngôn ngữ pretrained.
+Thư mục PDF hiện cần có tài liệu thực trước khi chạy lệnh `index`; không dùng
+dữ liệu ví dụ phép cộng trong `AI/data/mini_llm_examples.jsonl` để huấn luyện
+RAG vì dữ liệu đó không chứa kiến thức tài liệu cần truy xuất.
+
 ## Giới hạn an toàn
 
 - Chỉ truy cập file trong thư mục `--workspace`.

@@ -1,0 +1,6 @@
+google-genai>=1.0.0
+joblib
+numpy
+pandas
+scikit-learn
+pytest
